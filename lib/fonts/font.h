@@ -31,8 +31,23 @@ struct font_data {
 #define ACORN8x8_IDX	8
 #define	MINI4x6_IDX	9
 #define FONT6x10_IDX	10
-#define TER16x32_IDX	11
-#define FONT6x8_IDX	12
-#define TER10x18_IDX	13
+#define TER6x12_IDX	11
+#define TER8x14_IDX	12
+#define TER8x14B_IDX	13
+#define TER8x16_IDX	14
+#define TER8x16B_IDX	15
+#define TER10x18_IDX	16
+#define TER10x18B_IDX	17
+#define TER10x20_IDX	18
+#define TER10x20B_IDX	19
+#define TER11x22_IDX	20
+#define TER11x22B_IDX	21
+#define TER12x24_IDX	22
+#define TER12x24B_IDX	23
+#define TER14x28_IDX	24
+#define TER14x28B_IDX	25
+#define TER16x32_IDX	26
+#define TER16x32B_IDX	27
+#define FONT6x8_IDX	28
 
 #endif
